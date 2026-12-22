@@ -1,0 +1,6 @@
+{
+  "name": "Klasik 1-1 Macerası",
+  "description": "Klasik ilk bölümü kendi fotoğrafındaki yüzle oynayabileceğin yüksek kaliteli 2D platform oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
